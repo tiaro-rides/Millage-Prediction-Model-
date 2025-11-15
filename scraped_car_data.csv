@@ -1,0 +1,501 @@
+name,year,fuel,transmission,engine,mileage
+Ford Endeavour,2022,Petrol,Manual,2114 CC,16.0 kmpl
+Honda Civic,2018,Electric,Automatic,1630 CC,21.0 kmpl
+Toyota Fortuner,2019,Petrol,Automatic,1813 CC,13.1 kmpl
+Honda Amaze,2017,Electric,Manual,1743 CC,24.0 kmpl
+Honda Civic,2017,CNG,Manual,2340 CC,23.0 kmpl
+Tata Harrier,2018,Electric,Manual,2455 CC,23.5 kmpl
+Tata Altroz,2015,Electric,Automatic,2371 CC,23.8 kmpl
+Tata Harrier,2024,Electric,Automatic,1701 CC,24.9 kmpl
+Volkswagen Tiguan,2022,Diesel,Manual,1751 CC,18.8 kmpl
+Hyundai Venue,2022,Diesel,Manual,2263 CC,18.8 kmpl
+Tata Nexon,2015,Petrol,Manual,1720 CC,15.2 kmpl
+Volkswagen Tiguan,2017,Petrol,Automatic,2174 CC,16.2 kmpl
+Honda Civic,2024,CNG,Automatic,1540 CC,28.1 kmpl
+Ford Aspire,2022,Petrol,Manual,2183 CC,17.5 kmpl
+Volkswagen Vento,2017,Petrol,Manual,2112 CC,14.5 kmpl
+Mahindra Thar,2023,CNG,Manual,2357 CC,27.4 kmpl
+Tata Altroz,2021,Petrol,Automatic,1595 CC,18.0 kmpl
+Ford Aspire,2018,Petrol,Automatic,2338 CC,13.4 kmpl
+Mahindra Bolero,2016,Diesel,Manual,2073 CC,21.2 kmpl
+Toyota Glanza,2024,CNG,Automatic,1972 CC,28.0 kmpl
+Maruti Alto,2023,Electric,Manual,1032 CC,27.1 kmpl
+Mahindra XUV300,2015,CNG,Automatic,1573 CC,22.2 kmpl
+Toyota Innova,2015,Diesel,Automatic,1767 CC,16.3 kmpl
+Maruti Alto,2015,Diesel,Automatic,1019 CC,17.4 kmpl
+Maruti Swift,2017,Diesel,Automatic,1052 CC,22.5 kmpl
+Honda Jazz,2015,CNG,Automatic,1779 CC,22.5 kmpl
+Mahindra Thar,2015,Petrol,Automatic,1686 CC,16.1 kmpl
+Honda WR-V,2017,Diesel,Manual,2010 CC,18.5 kmpl
+Volkswagen Tiguan,2018,Petrol,Manual,2435 CC,17.3 kmpl
+Maruti Alto,2023,Petrol,Automatic,950 CC,19.1 kmpl
+Hyundai Verna,2021,Electric,Automatic,1845 CC,27.1 kmpl
+Volkswagen Tiguan,2021,Petrol,Manual,1598 CC,19.6 kmpl
+Honda Jazz,2018,Electric,Automatic,1619 CC,27.5 kmpl
+Volkswagen Vento,2023,CNG,Manual,2360 CC,30.4 kmpl
+Mahindra Scorpio,2016,Diesel,Manual,2219 CC,19.2 kmpl
+Volkswagen Passat,2022,CNG,Manual,1900 CC,27.5 kmpl
+Volkswagen Passat,2017,Diesel,Manual,1521 CC,20.4 kmpl
+Mahindra Thar,2016,Petrol,Automatic,2108 CC,15.7 kmpl
+Volkswagen Polo,2019,Electric,Manual,2315 CC,23.1 kmpl
+Maruti Dzire,2019,Diesel,Manual,2391 CC,18.2 kmpl
+Volkswagen Polo,2015,Diesel,Manual,2106 CC,20.7 kmpl
+Tata Nexon,2017,Electric,Automatic,1765 CC,26.0 kmpl
+Volkswagen Vento,2020,CNG,Automatic,2138 CC,27.7 kmpl
+Honda Civic,2024,CNG,Automatic,2366 CC,28.0 kmpl
+Toyota Fortuner,2021,Petrol,Automatic,2184 CC,16.4 kmpl
+Mahindra Bolero,2017,CNG,Manual,1591 CC,26.4 kmpl
+Volkswagen Tiguan,2020,CNG,Manual,2197 CC,28.6 kmpl
+Mahindra XUV700,2018,Diesel,Automatic,2282 CC,15.9 kmpl
+Maruti Wagon R,2019,CNG,Automatic,2273 CC,28.1 kmpl
+Toyota Urban Cruiser,2016,Electric,Automatic,2169 CC,21.5 kmpl
+Honda WR-V,2024,CNG,Automatic,2240 CC,29.9 kmpl
+Maruti Baleno,2024,Petrol,Manual,1289 CC,18.8 kmpl
+Volkswagen Vento,2020,Electric,Manual,1987 CC,27.7 kmpl
+Volkswagen Tiguan,2019,Diesel,Manual,1746 CC,24.4 kmpl
+Hyundai Verna,2019,Diesel,Manual,1784 CC,21.0 kmpl
+Toyota Fortuner,2024,Electric,Manual,2050 CC,26.9 kmpl
+Mahindra XUV300,2021,Diesel,Automatic,1299 CC,20.6 kmpl
+Maruti Wagon R,2018,Electric,Automatic,1835 CC,29.6 kmpl
+Volkswagen Passat,2018,Electric,Automatic,2189 CC,24.7 kmpl
+Toyota Camry,2015,Petrol,Automatic,2341 CC,15.5 kmpl
+Tata Safari,2016,Petrol,Manual,2253 CC,14.8 kmpl
+Volkswagen Polo,2024,Diesel,Automatic,1917 CC,21.3 kmpl
+Hyundai Venue,2016,Petrol,Manual,1912 CC,16.3 kmpl
+Tata Nexon,2018,Diesel,Manual,1656 CC,20.9 kmpl
+Honda City,2017,Electric,Automatic,1465 CC,23.2 kmpl
+Toyota Innova,2021,Petrol,Manual,1716 CC,20.0 kmpl
+Honda City,2015,Petrol,Automatic,1083 CC,17.9 kmpl
+Maruti Dzire,2023,CNG,Automatic,1764 CC,26.1 kmpl
+Volkswagen Passat,2017,Diesel,Manual,1643 CC,19.1 kmpl
+Honda Civic,2018,Petrol,Manual,1643 CC,15.2 kmpl
+Maruti Vitara Brezza,2019,Diesel,Automatic,2434 CC,22.4 kmpl
+Honda Amaze,2023,Diesel,Automatic,1991 CC,25.0 kmpl
+Mahindra XUV300,2022,Diesel,Manual,1393 CC,18.7 kmpl
+Toyota Innova,2021,Petrol,Manual,1631 CC,15.7 kmpl
+Toyota Glanza,2017,Petrol,Automatic,1681 CC,14.4 kmpl
+Mahindra Thar,2016,Electric,Automatic,1557 CC,22.3 kmpl
+Ford EcoSport,2021,Petrol,Manual,2472 CC,15.8 kmpl
+Toyota Innova,2023,Electric,Manual,2433 CC,21.9 kmpl
+Hyundai Grand i10,2019,Electric,Automatic,1012 CC,29.5 kmpl
+Hyundai i20,2015,Diesel,Manual,1414 CC,23.3 kmpl
+Mahindra Thar,2021,Petrol,Manual,1511 CC,17.0 kmpl
+Tata Harrier,2018,Diesel,Automatic,2197 CC,18.2 kmpl
+Tata Nexon,2018,Electric,Manual,1701 CC,21.4 kmpl
+Tata Tigor,2017,Petrol,Automatic,2093 CC,12.3 kmpl
+Tata Nexon,2016,Diesel,Automatic,1441 CC,23.8 kmpl
+Hyundai i20,2019,Diesel,Manual,1216 CC,23.8 kmpl
+Honda City,2015,Diesel,Manual,1098 CC,21.0 kmpl
+Tata Altroz,2019,CNG,Manual,2064 CC,32.7 kmpl
+Hyundai Verna,2015,Petrol,Automatic,1956 CC,15.7 kmpl
+Mahindra XUV700,2015,Electric,Automatic,1533 CC,24.1 kmpl
+Hyundai Creta,2016,Diesel,Automatic,1505 CC,23.7 kmpl
+Maruti Swift,2021,CNG,Manual,1340 CC,30.0 kmpl
+Honda Jazz,2021,Diesel,Automatic,2263 CC,23.7 kmpl
+Honda Amaze,2018,Petrol,Automatic,1980 CC,19.8 kmpl
+Toyota Fortuner,2017,Petrol,Manual,2296 CC,12.6 kmpl
+Volkswagen Polo,2016,Diesel,Manual,1949 CC,19.6 kmpl
+Honda Jazz,2017,CNG,Manual,2162 CC,22.6 kmpl
+Volkswagen Polo,2017,Electric,Manual,2166 CC,25.6 kmpl
+Hyundai Venue,2024,CNG,Manual,2288 CC,25.2 kmpl
+Tata Nexon,2019,Petrol,Automatic,1545 CC,15.6 kmpl
+Maruti Ertiga,2024,Petrol,Manual,1572 CC,19.5 kmpl
+Mahindra Thar,2015,Diesel,Automatic,1756 CC,15.9 kmpl
+Toyota Fortuner,2021,Diesel,Automatic,1885 CC,24.2 kmpl
+Ford Aspire,2016,Diesel,Automatic,2238 CC,16.8 kmpl
+Ford EcoSport,2024,CNG,Manual,1772 CC,26.5 kmpl
+Maruti Wagon R,2018,Petrol,Automatic,1893 CC,15.1 kmpl
+Tata Harrier,2018,CNG,Automatic,1533 CC,23.0 kmpl
+Tata Tigor,2024,Electric,Automatic,1942 CC,26.2 kmpl
+Tata Nexon,2015,Petrol,Automatic,1476 CC,15.1 kmpl
+Honda City,2021,CNG,Manual,1030 CC,28.4 kmpl
+Toyota Fortuner,2018,Electric,Manual,1503 CC,22.9 kmpl
+Mahindra Thar,2023,Diesel,Manual,2214 CC,23.2 kmpl
+Honda Civic,2019,Diesel,Automatic,1617 CC,22.5 kmpl
+Maruti Baleno,2020,Petrol,Automatic,1138 CC,20.0 kmpl
+Tata Altroz,2017,Petrol,Automatic,2189 CC,19.3 kmpl
+Hyundai Venue,2022,Diesel,Automatic,1820 CC,24.5 kmpl
+Maruti Alto,2022,Diesel,Manual,893 CC,23.6 kmpl
+Hyundai Tucson,2019,Electric,Manual,1636 CC,25.2 kmpl
+Honda Jazz,2015,Electric,Automatic,2417 CC,20.2 kmpl
+Toyota Camry,2019,Petrol,Manual,2350 CC,17.9 kmpl
+Honda Amaze,2018,Petrol,Manual,1541 CC,20.0 kmpl
+Ford Endeavour,2017,Petrol,Automatic,2364 CC,13.8 kmpl
+Ford EcoSport,2023,Petrol,Manual,2002 CC,16.9 kmpl
+Volkswagen Tiguan,2021,CNG,Automatic,2145 CC,25.7 kmpl
+Hyundai Grand i10,2015,Electric,Automatic,1030 CC,26.0 kmpl
+Honda City,2018,Diesel,Automatic,1009 CC,23.6 kmpl
+Mahindra XUV300,2018,Petrol,Automatic,1214 CC,16.3 kmpl
+Toyota Urban Cruiser,2016,CNG,Manual,2126 CC,25.7 kmpl
+Toyota Fortuner,2019,Electric,Manual,1753 CC,23.7 kmpl
+Ford Figo,2024,Petrol,Automatic,1009 CC,20.0 kmpl
+Ford Endeavour,2018,Electric,Automatic,1632 CC,26.5 kmpl
+Hyundai i20,2020,CNG,Manual,1461 CC,28.0 kmpl
+Mahindra Thar,2021,Petrol,Automatic,2112 CC,20.0 kmpl
+Tata Nexon,2019,Petrol,Automatic,1635 CC,17.7 kmpl
+Hyundai i20,2017,CNG,Automatic,1024 CC,25.5 kmpl
+Honda City,2017,Diesel,Automatic,1024 CC,16.1 kmpl
+Volkswagen Polo,2015,Petrol,Manual,2161 CC,14.3 kmpl
+Maruti Vitara Brezza,2015,Electric,Manual,2188 CC,22.1 kmpl
+Mahindra Bolero,2022,Petrol,Manual,2268 CC,15.8 kmpl
+Honda Jazz,2022,CNG,Automatic,1531 CC,24.6 kmpl
+Tata Altroz,2016,Petrol,Automatic,1870 CC,12.0 kmpl
+Hyundai Tucson,2020,CNG,Manual,2143 CC,28.1 kmpl
+Tata Altroz,2024,Diesel,Manual,2377 CC,24.5 kmpl
+Honda Jazz,2022,Diesel,Manual,1738 CC,18.6 kmpl
+Honda City,2022,Diesel,Manual,1095 CC,25.0 kmpl
+Volkswagen Passat,2018,Petrol,Automatic,1968 CC,16.9 kmpl
+Ford Endeavour,2016,CNG,Automatic,2274 CC,28.1 kmpl
+Maruti Vitara Brezza,2019,Electric,Manual,2245 CC,27.8 kmpl
+Honda WR-V,2018,Petrol,Manual,2433 CC,14.8 kmpl
+Tata Tigor,2017,Electric,Automatic,2353 CC,26.7 kmpl
+Mahindra Thar,2021,Electric,Automatic,2220 CC,25.5 kmpl
+Maruti Vitara Brezza,2023,Diesel,Automatic,1734 CC,24.1 kmpl
+Tata Safari,2016,CNG,Manual,1574 CC,31.1 kmpl
+Maruti Ertiga,2016,Petrol,Manual,1652 CC,17.2 kmpl
+Mahindra Scorpio,2021,Petrol,Automatic,1841 CC,20.0 kmpl
+Maruti Wagon R,2021,Diesel,Manual,1900 CC,24.8 kmpl
+Toyota Fortuner,2016,Electric,Automatic,1862 CC,21.5 kmpl
+Toyota Innova,2021,Electric,Manual,1809 CC,28.0 kmpl
+Ford Endeavour,2020,Diesel,Manual,1811 CC,19.6 kmpl
+Mahindra Thar,2016,Petrol,Automatic,1949 CC,16.0 kmpl
+Maruti Swift,2015,Petrol,Manual,1426 CC,15.3 kmpl
+Honda Jazz,2016,Petrol,Automatic,1671 CC,20.0 kmpl
+Mahindra Scorpio,2017,Petrol,Automatic,2454 CC,12.0 kmpl
+Mahindra Thar,2022,CNG,Manual,1580 CC,29.1 kmpl
+Mahindra XUV700,2016,Petrol,Automatic,2154 CC,15.1 kmpl
+Volkswagen Vento,2021,Petrol,Manual,2293 CC,16.4 kmpl
+Tata Harrier,2021,Diesel,Manual,2128 CC,22.1 kmpl
+Honda Civic,2016,CNG,Automatic,1871 CC,26.8 kmpl
+Hyundai i20,2022,CNG,Automatic,1187 CC,23.2 kmpl
+Ford Endeavour,2021,CNG,Automatic,1996 CC,29.4 kmpl
+Tata Harrier,2015,Electric,Manual,1925 CC,23.3 kmpl
+Hyundai Tucson,2021,Petrol,Manual,1773 CC,13.5 kmpl
+Volkswagen Passat,2017,CNG,Manual,2313 CC,24.3 kmpl
+Tata Tigor,2023,Electric,Automatic,2247 CC,29.4 kmpl
+Maruti Vitara Brezza,2021,Electric,Manual,2076 CC,23.2 kmpl
+Mahindra Scorpio,2018,Diesel,Automatic,1792 CC,17.4 kmpl
+Mahindra XUV700,2015,Petrol,Automatic,2463 CC,14.0 kmpl
+Volkswagen Tiguan,2022,CNG,Automatic,2344 CC,26.5 kmpl
+Toyota Camry,2022,Electric,Manual,2074 CC,23.8 kmpl
+Maruti Swift,2024,CNG,Automatic,1261 CC,29.2 kmpl
+Ford EcoSport,2023,CNG,Automatic,2389 CC,23.3 kmpl
+Maruti Alto,2017,Diesel,Manual,919 CC,25.0 kmpl
+Maruti Swift,2018,Diesel,Manual,1097 CC,19.5 kmpl
+Tata Nexon,2017,Petrol,Automatic,1531 CC,15.6 kmpl
+Ford Endeavour,2023,Petrol,Manual,2454 CC,15.6 kmpl
+Mahindra Thar,2019,Electric,Automatic,2413 CC,19.4 kmpl
+Tata Tigor,2019,Petrol,Manual,1613 CC,12.0 kmpl
+Tata Altroz,2024,CNG,Automatic,1539 CC,27.5 kmpl
+Tata Nexon,2020,Electric,Manual,1535 CC,28.4 kmpl
+Maruti Wagon R,2024,Electric,Manual,2166 CC,28.1 kmpl
+Ford EcoSport,2024,Petrol,Manual,1530 CC,19.3 kmpl
+Honda Civic,2021,CNG,Automatic,1855 CC,27.4 kmpl
+Toyota Fortuner,2015,Petrol,Manual,1859 CC,17.8 kmpl
+Volkswagen Polo,2017,Electric,Automatic,1966 CC,21.7 kmpl
+Volkswagen Vento,2019,Petrol,Automatic,1695 CC,18.1 kmpl
+Maruti Baleno,2020,Petrol,Automatic,1473 CC,16.8 kmpl
+Hyundai Creta,2018,CNG,Manual,1580 CC,29.5 kmpl
+Honda Amaze,2021,Diesel,Automatic,1929 CC,19.5 kmpl
+Honda Civic,2023,CNG,Manual,2386 CC,30.6 kmpl
+Ford Figo,2018,Diesel,Manual,826 CC,23.7 kmpl
+Mahindra Bolero,2022,Electric,Manual,1520 CC,27.9 kmpl
+Honda City,2024,Electric,Automatic,1014 CC,31.8 kmpl
+Maruti Swift,2022,Electric,Automatic,1270 CC,25.0 kmpl
+Tata Safari,2022,CNG,Manual,2185 CC,26.9 kmpl
+Ford Aspire,2019,Electric,Automatic,1877 CC,22.2 kmpl
+Maruti Ertiga,2018,Electric,Manual,2177 CC,22.6 kmpl
+Toyota Urban Cruiser,2019,Diesel,Automatic,2083 CC,18.4 kmpl
+Ford Figo,2023,Petrol,Automatic,901 CC,14.3 kmpl
+Honda Jazz,2022,Petrol,Manual,2087 CC,20.0 kmpl
+Toyota Innova,2024,Electric,Automatic,1741 CC,24.8 kmpl
+Maruti Swift,2015,Petrol,Automatic,1153 CC,17.2 kmpl
+Mahindra Scorpio,2016,CNG,Automatic,1605 CC,23.0 kmpl
+Honda Civic,2017,CNG,Automatic,1508 CC,32.4 kmpl
+Volkswagen Passat,2016,Electric,Automatic,1583 CC,23.2 kmpl
+Ford Aspire,2018,Electric,Automatic,1889 CC,26.1 kmpl
+Hyundai Tucson,2016,Diesel,Automatic,1586 CC,25.0 kmpl
+Honda Amaze,2017,CNG,Automatic,1855 CC,25.4 kmpl
+Toyota Fortuner,2020,Diesel,Manual,2161 CC,20.3 kmpl
+Volkswagen Polo,2017,Electric,Automatic,2254 CC,26.1 kmpl
+Ford Figo,2022,Electric,Manual,803 CC,28.9 kmpl
+Mahindra Bolero,2022,Diesel,Manual,2446 CC,24.9 kmpl
+Volkswagen Passat,2016,CNG,Automatic,2431 CC,23.4 kmpl
+Honda Amaze,2020,Petrol,Automatic,2142 CC,18.8 kmpl
+Honda Amaze,2022,Electric,Automatic,1977 CC,24.9 kmpl
+Mahindra Scorpio,2021,Petrol,Manual,2433 CC,13.6 kmpl
+Toyota Urban Cruiser,2022,CNG,Manual,1583 CC,29.2 kmpl
+Mahindra XUV700,2023,Petrol,Automatic,1565 CC,17.9 kmpl
+Toyota Glanza,2021,CNG,Manual,1894 CC,29.4 kmpl
+Mahindra Scorpio,2024,Electric,Automatic,1860 CC,28.4 kmpl
+Volkswagen Vento,2018,Electric,Manual,1606 CC,28.1 kmpl
+Tata Tigor,2019,Petrol,Manual,2131 CC,17.7 kmpl
+Ford Figo,2018,Diesel,Automatic,929 CC,23.4 kmpl
+Hyundai Venue,2015,CNG,Manual,1697 CC,28.8 kmpl
+Toyota Urban Cruiser,2016,Electric,Manual,2310 CC,22.3 kmpl
+Maruti Baleno,2023,CNG,Manual,1183 CC,34.3 kmpl
+Toyota Urban Cruiser,2018,Electric,Automatic,2245 CC,24.1 kmpl
+Tata Nexon,2021,Electric,Manual,1551 CC,24.7 kmpl
+Hyundai i20,2024,Electric,Manual,1231 CC,29.0 kmpl
+Honda City,2018,Petrol,Manual,1146 CC,20.0 kmpl
+Mahindra Bolero,2016,Diesel,Automatic,2465 CC,20.9 kmpl
+Maruti Wagon R,2023,Petrol,Manual,1658 CC,20.0 kmpl
+Tata Tigor,2020,CNG,Automatic,1981 CC,28.0 kmpl
+Honda Civic,2015,Electric,Automatic,2321 CC,25.5 kmpl
+Ford EcoSport,2017,Electric,Manual,1972 CC,27.8 kmpl
+Volkswagen Polo,2017,Electric,Automatic,2485 CC,25.4 kmpl
+Maruti Alto,2019,Diesel,Automatic,1103 CC,24.4 kmpl
+Tata Harrier,2023,Electric,Manual,2493 CC,24.7 kmpl
+Honda Amaze,2019,CNG,Manual,1835 CC,24.9 kmpl
+Toyota Innova,2018,CNG,Manual,2282 CC,22.3 kmpl
+Mahindra XUV300,2018,Electric,Manual,1763 CC,25.5 kmpl
+Tata Tigor,2017,Electric,Automatic,1605 CC,23.0 kmpl
+Maruti Ertiga,2021,CNG,Automatic,2085 CC,25.0 kmpl
+Ford Endeavour,2015,Diesel,Manual,1797 CC,20.4 kmpl
+Mahindra XUV700,2022,Petrol,Automatic,2058 CC,16.2 kmpl
+Ford Figo,2020,Petrol,Automatic,1019 CC,19.7 kmpl
+Hyundai i20,2024,Electric,Automatic,1207 CC,24.7 kmpl
+Toyota Fortuner,2022,CNG,Automatic,1559 CC,27.2 kmpl
+Ford Figo,2019,CNG,Manual,907 CC,31.7 kmpl
+Ford EcoSport,2015,Diesel,Automatic,2304 CC,15.8 kmpl
+Mahindra XUV300,2023,Diesel,Manual,1519 CC,22.4 kmpl
+Tata Harrier,2017,Diesel,Automatic,2136 CC,20.6 kmpl
+Hyundai Venue,2018,Electric,Manual,1852 CC,24.1 kmpl
+Maruti Swift,2020,Petrol,Manual,1195 CC,20.0 kmpl
+Toyota Urban Cruiser,2019,Electric,Automatic,2211 CC,23.6 kmpl
+Tata Harrier,2017,Diesel,Automatic,1629 CC,25.0 kmpl
+Mahindra Bolero,2022,Diesel,Automatic,1941 CC,24.2 kmpl
+Ford Aspire,2023,CNG,Automatic,2117 CC,24.1 kmpl
+Toyota Glanza,2017,Electric,Automatic,1736 CC,23.7 kmpl
+Mahindra XUV300,2018,Electric,Automatic,1563 CC,22.3 kmpl
+Volkswagen Tiguan,2015,Petrol,Automatic,1959 CC,14.0 kmpl
+Hyundai Venue,2018,Petrol,Manual,1613 CC,15.4 kmpl
+Hyundai Verna,2023,Petrol,Manual,2342 CC,14.6 kmpl
+Honda WR-V,2021,Diesel,Automatic,1965 CC,21.0 kmpl
+Tata Tigor,2024,Electric,Manual,2060 CC,24.2 kmpl
+Hyundai Venue,2017,Diesel,Automatic,2169 CC,21.7 kmpl
+Ford EcoSport,2017,Diesel,Manual,1629 CC,19.2 kmpl
+Mahindra Bolero,2016,Electric,Automatic,2036 CC,24.9 kmpl
+Maruti Ertiga,2020,Diesel,Manual,1935 CC,18.4 kmpl
+Maruti Ertiga,2023,Petrol,Manual,1981 CC,19.5 kmpl
+Volkswagen Passat,2018,Diesel,Manual,2327 CC,21.8 kmpl
+Volkswagen Polo,2016,Electric,Manual,1966 CC,20.6 kmpl
+Maruti Baleno,2016,Petrol,Manual,1055 CC,18.7 kmpl
+Ford EcoSport,2021,CNG,Manual,1598 CC,25.5 kmpl
+Ford Endeavour,2015,Electric,Automatic,2114 CC,22.9 kmpl
+Toyota Glanza,2018,Electric,Automatic,1921 CC,23.3 kmpl
+Tata Altroz,2021,CNG,Automatic,2481 CC,28.9 kmpl
+Mahindra XUV300,2021,Diesel,Automatic,1604 CC,18.8 kmpl
+Ford EcoSport,2015,Petrol,Manual,2485 CC,15.8 kmpl
+Hyundai Venue,2019,Petrol,Automatic,2496 CC,12.8 kmpl
+Toyota Camry,2019,Electric,Automatic,1682 CC,22.9 kmpl
+Hyundai Grand i10,2016,Electric,Manual,1032 CC,25.7 kmpl
+Hyundai Venue,2015,Petrol,Automatic,1516 CC,17.9 kmpl
+Maruti Swift,2016,Electric,Automatic,1028 CC,24.8 kmpl
+Toyota Camry,2021,Diesel,Automatic,2454 CC,18.5 kmpl
+Maruti Dzire,2021,Electric,Manual,1966 CC,23.3 kmpl
+Volkswagen Polo,2022,Petrol,Manual,1542 CC,19.5 kmpl
+Maruti Wagon R,2017,Electric,Manual,2163 CC,16.6 kmpl
+Ford Figo,2018,CNG,Automatic,1198 CC,29.4 kmpl
+Honda Jazz,2024,Petrol,Manual,1849 CC,17.4 kmpl
+Volkswagen Passat,2015,CNG,Automatic,2267 CC,22.6 kmpl
+Ford Figo,2017,Petrol,Automatic,1181 CC,19.4 kmpl
+Hyundai Venue,2018,Electric,Manual,1987 CC,22.4 kmpl
+Tata Safari,2016,CNG,Automatic,2282 CC,22.6 kmpl
+Mahindra Bolero,2024,Petrol,Automatic,2289 CC,15.8 kmpl
+Toyota Urban Cruiser,2017,Diesel,Manual,2387 CC,19.4 kmpl
+Ford EcoSport,2023,CNG,Automatic,1648 CC,31.4 kmpl
+Volkswagen Vento,2022,Diesel,Manual,2162 CC,22.8 kmpl
+Honda City,2020,Electric,Manual,1268 CC,22.2 kmpl
+Tata Safari,2018,CNG,Automatic,2106 CC,24.0 kmpl
+Tata Safari,2015,Electric,Manual,2202 CC,17.6 kmpl
+Ford EcoSport,2021,Electric,Manual,1780 CC,26.8 kmpl
+Volkswagen Passat,2015,Electric,Manual,2014 CC,23.5 kmpl
+Volkswagen Tiguan,2024,Diesel,Manual,1972 CC,24.4 kmpl
+Honda Amaze,2023,Electric,Manual,1892 CC,29.3 kmpl
+Mahindra Scorpio,2024,Diesel,Automatic,1511 CC,23.7 kmpl
+Honda Jazz,2021,Diesel,Automatic,1710 CC,24.3 kmpl
+Tata Tigor,2018,Diesel,Automatic,1726 CC,18.0 kmpl
+Maruti Vitara Brezza,2021,Electric,Manual,2025 CC,24.0 kmpl
+Tata Harrier,2021,Electric,Automatic,2387 CC,22.6 kmpl
+Toyota Camry,2015,CNG,Automatic,1710 CC,25.6 kmpl
+Mahindra Scorpio,2020,Petrol,Manual,2367 CC,12.0 kmpl
+Toyota Innova,2021,Petrol,Automatic,2330 CC,18.0 kmpl
+Honda WR-V,2023,Electric,Automatic,2312 CC,19.9 kmpl
+Ford Figo,2021,Petrol,Automatic,1199 CC,18.7 kmpl
+Toyota Urban Cruiser,2024,Diesel,Manual,2472 CC,25.0 kmpl
+Mahindra XUV700,2017,Petrol,Manual,1925 CC,20.0 kmpl
+Honda Amaze,2017,Petrol,Manual,2331 CC,17.0 kmpl
+Hyundai Venue,2018,Diesel,Automatic,1759 CC,17.1 kmpl
+Honda City,2022,Petrol,Automatic,1325 CC,18.0 kmpl
+Maruti Vitara Brezza,2018,Electric,Manual,2047 CC,21.2 kmpl
+Volkswagen Passat,2024,Diesel,Automatic,1719 CC,19.5 kmpl
+Maruti Wagon R,2020,Electric,Manual,2312 CC,22.3 kmpl
+Honda WR-V,2016,Diesel,Manual,1940 CC,21.9 kmpl
+Mahindra Scorpio,2022,CNG,Automatic,1971 CC,25.5 kmpl
+Hyundai Creta,2022,Electric,Automatic,1512 CC,26.0 kmpl
+Tata Nexon,2017,CNG,Manual,1583 CC,27.9 kmpl
+Tata Nexon,2015,Diesel,Manual,1689 CC,19.9 kmpl
+Volkswagen Polo,2016,Electric,Automatic,1542 CC,25.2 kmpl
+Maruti Baleno,2020,Diesel,Automatic,1097 CC,21.7 kmpl
+Volkswagen Tiguan,2021,Diesel,Automatic,1843 CC,25.0 kmpl
+Honda Amaze,2017,Electric,Manual,2330 CC,25.1 kmpl
+Hyundai Grand i10,2018,Diesel,Manual,1175 CC,20.3 kmpl
+Ford Figo,2018,Electric,Automatic,1180 CC,24.2 kmpl
+Volkswagen Passat,2015,Diesel,Automatic,1726 CC,16.3 kmpl
+Maruti Alto,2016,CNG,Manual,996 CC,30.4 kmpl
+Volkswagen Passat,2023,Electric,Manual,2096 CC,21.9 kmpl
+Maruti Vitara Brezza,2022,Diesel,Automatic,2327 CC,22.6 kmpl
+Honda Jazz,2016,CNG,Automatic,1985 CC,23.3 kmpl
+Volkswagen Passat,2019,Electric,Automatic,2187 CC,20.2 kmpl
+Volkswagen Polo,2021,Electric,Manual,2074 CC,25.5 kmpl
+Tata Safari,2016,Electric,Automatic,1601 CC,26.6 kmpl
+Honda City,2018,Petrol,Automatic,1417 CC,15.8 kmpl
+Mahindra XUV300,2017,Petrol,Automatic,1676 CC,17.0 kmpl
+Maruti Wagon R,2022,Diesel,Automatic,1630 CC,24.8 kmpl
+Volkswagen Polo,2022,Diesel,Automatic,1916 CC,19.3 kmpl
+Hyundai Verna,2023,CNG,Automatic,2395 CC,21.6 kmpl
+Honda Jazz,2017,Petrol,Automatic,2392 CC,17.0 kmpl
+Toyota Innova,2018,Electric,Manual,2467 CC,19.1 kmpl
+Volkswagen Tiguan,2017,Electric,Automatic,2420 CC,23.9 kmpl
+Toyota Glanza,2015,CNG,Manual,2366 CC,22.5 kmpl
+Ford Figo,2017,Petrol,Automatic,1050 CC,17.2 kmpl
+Mahindra Bolero,2019,Electric,Automatic,2046 CC,20.6 kmpl
+Honda WR-V,2015,Petrol,Automatic,2355 CC,15.8 kmpl
+Toyota Glanza,2021,Diesel,Manual,1572 CC,23.6 kmpl
+Ford EcoSport,2017,CNG,Automatic,1897 CC,24.8 kmpl
+Maruti Swift,2022,Electric,Manual,1141 CC,27.4 kmpl
+Honda City,2023,Electric,Manual,1067 CC,28.9 kmpl
+Mahindra XUV700,2022,CNG,Manual,2194 CC,29.4 kmpl
+Mahindra XUV700,2017,CNG,Automatic,1993 CC,25.2 kmpl
+Tata Nexon,2023,Electric,Manual,1681 CC,28.9 kmpl
+Maruti Wagon R,2021,CNG,Automatic,1831 CC,28.0 kmpl
+Toyota Urban Cruiser,2020,Electric,Manual,2318 CC,22.3 kmpl
+Maruti Wagon R,2017,Electric,Manual,1954 CC,23.8 kmpl
+Honda WR-V,2016,Electric,Automatic,1846 CC,23.0 kmpl
+Ford Figo,2020,Diesel,Manual,1009 CC,21.7 kmpl
+Volkswagen Tiguan,2024,Petrol,Manual,1592 CC,19.4 kmpl
+Tata Nexon,2017,Electric,Automatic,1490 CC,25.8 kmpl
+Maruti Ertiga,2015,Diesel,Automatic,2054 CC,25.0 kmpl
+Ford EcoSport,2019,Petrol,Automatic,1817 CC,15.5 kmpl
+Maruti Wagon R,2017,CNG,Manual,1682 CC,30.4 kmpl
+Tata Altroz,2017,CNG,Manual,1626 CC,23.7 kmpl
+Toyota Urban Cruiser,2019,Petrol,Automatic,1944 CC,12.8 kmpl
+Tata Harrier,2021,Electric,Automatic,1952 CC,22.1 kmpl
+Hyundai Creta,2016,Electric,Automatic,1619 CC,22.1 kmpl
+Toyota Glanza,2015,Petrol,Automatic,1877 CC,14.4 kmpl
+Tata Nexon,2024,Diesel,Manual,1465 CC,25.0 kmpl
+Honda City,2023,CNG,Automatic,1258 CC,27.9 kmpl
+Maruti Swift,2017,CNG,Manual,1310 CC,28.5 kmpl
+Hyundai Venue,2019,Diesel,Manual,1626 CC,23.0 kmpl
+Toyota Urban Cruiser,2020,CNG,Automatic,1919 CC,30.2 kmpl
+Tata Harrier,2016,Electric,Manual,1694 CC,25.9 kmpl
+Volkswagen Tiguan,2024,CNG,Manual,1617 CC,31.9 kmpl
+Maruti Vitara Brezza,2016,Electric,Automatic,2432 CC,23.6 kmpl
+Hyundai Grand i10,2017,CNG,Manual,925 CC,24.9 kmpl
+Maruti Ertiga,2019,Electric,Automatic,2187 CC,25.2 kmpl
+Tata Harrier,2019,Diesel,Automatic,1843 CC,19.1 kmpl
+Toyota Fortuner,2020,CNG,Automatic,2486 CC,24.1 kmpl
+Mahindra Scorpio,2019,Diesel,Manual,2048 CC,25.0 kmpl
+Tata Altroz,2021,Diesel,Automatic,2285 CC,18.0 kmpl
+Volkswagen Vento,2018,Petrol,Manual,1988 CC,14.0 kmpl
+Maruti Wagon R,2016,Petrol,Automatic,2320 CC,12.0 kmpl
+Volkswagen Polo,2017,Diesel,Manual,1840 CC,19.2 kmpl
+Toyota Urban Cruiser,2021,Electric,Manual,1884 CC,25.6 kmpl
+Ford Figo,2018,CNG,Manual,1072 CC,27.5 kmpl
+Hyundai Tucson,2023,Electric,Automatic,2286 CC,22.9 kmpl
+Toyota Camry,2019,Diesel,Manual,2321 CC,19.6 kmpl
+Toyota Urban Cruiser,2020,CNG,Manual,1975 CC,25.1 kmpl
+Hyundai Grand i10,2020,Petrol,Manual,946 CC,20.0 kmpl
+Hyundai Grand i10,2018,Electric,Automatic,982 CC,26.3 kmpl
+Ford Aspire,2023,CNG,Automatic,1964 CC,27.0 kmpl
+Hyundai Grand i10,2017,CNG,Manual,1038 CC,31.1 kmpl
+Volkswagen Passat,2017,CNG,Automatic,1822 CC,25.3 kmpl
+Mahindra XUV300,2021,Electric,Automatic,1679 CC,27.7 kmpl
+Volkswagen Vento,2019,Electric,Automatic,1693 CC,25.4 kmpl
+Mahindra XUV700,2017,CNG,Automatic,1763 CC,30.9 kmpl
+Ford EcoSport,2022,Electric,Manual,1687 CC,24.1 kmpl
+Ford EcoSport,2018,CNG,Automatic,2202 CC,23.5 kmpl
+Mahindra Thar,2017,Electric,Manual,2409 CC,23.3 kmpl
+Tata Harrier,2017,CNG,Automatic,2027 CC,25.7 kmpl
+Mahindra Bolero,2016,Diesel,Automatic,1512 CC,22.5 kmpl
+Hyundai Verna,2022,CNG,Automatic,2131 CC,25.5 kmpl
+Maruti Swift,2023,Diesel,Manual,1268 CC,20.3 kmpl
+Tata Altroz,2023,Petrol,Automatic,1530 CC,12.0 kmpl
+Hyundai Grand i10,2022,Diesel,Automatic,947 CC,24.6 kmpl
+Toyota Glanza,2019,Electric,Manual,1521 CC,24.6 kmpl
+Ford Figo,2016,Diesel,Automatic,1153 CC,25.0 kmpl
+Maruti Vitara Brezza,2023,CNG,Manual,2360 CC,27.8 kmpl
+Ford Endeavour,2016,Electric,Manual,1889 CC,20.7 kmpl
+Maruti Wagon R,2023,Petrol,Manual,2158 CC,20.0 kmpl
+Toyota Glanza,2016,CNG,Manual,1640 CC,27.1 kmpl
+Mahindra Bolero,2017,Petrol,Manual,2197 CC,16.4 kmpl
+Toyota Camry,2023,Electric,Manual,2405 CC,22.2 kmpl
+Tata Safari,2019,Petrol,Automatic,2375 CC,16.6 kmpl
+Maruti Wagon R,2018,CNG,Manual,2151 CC,28.9 kmpl
+Maruti Wagon R,2020,Electric,Manual,2039 CC,24.8 kmpl
+Volkswagen Vento,2017,Electric,Manual,2391 CC,25.0 kmpl
+Tata Harrier,2019,Petrol,Automatic,1530 CC,18.8 kmpl
+Mahindra XUV700,2018,Petrol,Manual,1672 CC,16.9 kmpl
+Tata Harrier,2023,Electric,Automatic,1762 CC,22.6 kmpl
+Maruti Dzire,2019,Electric,Manual,1726 CC,30.0 kmpl
+Maruti Ertiga,2020,Diesel,Manual,1543 CC,18.6 kmpl
+Mahindra Scorpio,2020,Petrol,Automatic,1897 CC,18.4 kmpl
+Maruti Alto,2020,Petrol,Automatic,981 CC,20.0 kmpl
+Hyundai Grand i10,2024,Diesel,Manual,1139 CC,25.0 kmpl
+Volkswagen Tiguan,2015,Electric,Automatic,2197 CC,23.4 kmpl
+Maruti Baleno,2019,Diesel,Manual,1479 CC,20.2 kmpl
+Maruti Swift,2021,Diesel,Manual,1243 CC,25.0 kmpl
+Tata Tigor,2021,Electric,Manual,1806 CC,27.0 kmpl
+Honda City,2021,Petrol,Automatic,1455 CC,18.8 kmpl
+Hyundai Grand i10,2021,Electric,Automatic,803 CC,28.8 kmpl
+Tata Tigor,2016,CNG,Manual,2299 CC,21.5 kmpl
+Toyota Fortuner,2023,Diesel,Manual,1893 CC,20.6 kmpl
+Honda Jazz,2019,Electric,Automatic,1567 CC,22.2 kmpl
+Toyota Glanza,2023,CNG,Manual,1988 CC,26.7 kmpl
+Hyundai i20,2016,Petrol,Automatic,1307 CC,16.8 kmpl
+Mahindra Thar,2016,CNG,Automatic,2072 CC,25.4 kmpl
+Mahindra Scorpio,2024,Diesel,Manual,1722 CC,21.0 kmpl
+Toyota Urban Cruiser,2015,Petrol,Automatic,1830 CC,12.6 kmpl
+Honda WR-V,2020,Petrol,Automatic,2079 CC,16.0 kmpl
+Honda Civic,2023,Diesel,Manual,2482 CC,20.4 kmpl
+Mahindra Scorpio,2024,Diesel,Automatic,2119 CC,23.1 kmpl
+Ford Endeavour,2024,Electric,Automatic,1851 CC,24.9 kmpl
+Honda City,2018,Electric,Automatic,1341 CC,27.3 kmpl
+Toyota Glanza,2024,CNG,Manual,2480 CC,27.7 kmpl
+Toyota Fortuner,2021,Electric,Automatic,2102 CC,24.9 kmpl
+Tata Harrier,2018,Petrol,Automatic,2259 CC,14.5 kmpl
+Hyundai Verna,2015,Electric,Manual,2104 CC,21.7 kmpl
+Mahindra Thar,2017,Petrol,Manual,2102 CC,16.9 kmpl
+Hyundai Tucson,2015,Diesel,Manual,1615 CC,16.6 kmpl
+Maruti Baleno,2015,Diesel,Automatic,1364 CC,25.0 kmpl
+Honda Jazz,2023,Petrol,Manual,2389 CC,15.5 kmpl
+Toyota Urban Cruiser,2022,CNG,Manual,1598 CC,29.6 kmpl
+Honda Jazz,2021,CNG,Manual,1826 CC,32.4 kmpl
+Ford Figo,2018,CNG,Automatic,915 CC,26.1 kmpl
+Volkswagen Tiguan,2021,Diesel,Automatic,1993 CC,19.6 kmpl
+Honda Jazz,2022,CNG,Manual,1663 CC,31.0 kmpl
+Volkswagen Passat,2024,Electric,Manual,1789 CC,24.9 kmpl
+Ford EcoSport,2019,CNG,Automatic,1680 CC,29.0 kmpl
+Maruti Dzire,2020,Diesel,Manual,2324 CC,21.3 kmpl
+Tata Tigor,2017,Electric,Manual,1841 CC,23.5 kmpl
+Toyota Glanza,2020,CNG,Manual,1919 CC,28.1 kmpl
+Hyundai Tucson,2019,Petrol,Automatic,1910 CC,18.9 kmpl
+Maruti Ertiga,2020,Electric,Manual,2027 CC,29.1 kmpl
+Maruti Alto,2021,CNG,Automatic,1001 CC,23.7 kmpl
+Mahindra XUV700,2015,CNG,Automatic,1509 CC,26.3 kmpl
+Honda Civic,2019,Diesel,Manual,2332 CC,22.4 kmpl
+Honda WR-V,2015,Petrol,Manual,1587 CC,16.1 kmpl
+Ford Aspire,2020,Petrol,Manual,1906 CC,16.9 kmpl
+Hyundai Venue,2023,Petrol,Automatic,2262 CC,16.6 kmpl
+Toyota Glanza,2019,CNG,Manual,2074 CC,27.2 kmpl
+Volkswagen Tiguan,2021,Electric,Manual,2348 CC,24.9 kmpl
+Volkswagen Passat,2016,Petrol,Manual,1542 CC,16.1 kmpl
+Toyota Camry,2022,Diesel,Automatic,2300 CC,24.0 kmpl
+Honda City,2015,Petrol,Automatic,1338 CC,14.4 kmpl
+Tata Altroz,2020,Electric,Manual,1739 CC,22.7 kmpl
+Honda Jazz,2024,Petrol,Automatic,1594 CC,20.0 kmpl
+Ford Figo,2022,Diesel,Manual,1112 CC,25.0 kmpl
+Honda Amaze,2021,CNG,Manual,1709 CC,24.6 kmpl
+Volkswagen Passat,2015,Petrol,Automatic,1625 CC,15.1 kmpl
+Mahindra XUV700,2019,Petrol,Automatic,2345 CC,12.8 kmpl
